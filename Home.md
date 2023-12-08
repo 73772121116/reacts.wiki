@@ -24,6 +24,9 @@
 
 ## 3. Create a remote repo in Github account with the name as register_number. 1M
 
+![Screenshot from 2023-12-08 17-55-08](https://github.com/73772121116/reacts/assets/153062366/4b5befae-560c-49d9-b8b8-05415f6ae59f)
+
+
 ## 4. Create a file with in the format register_number.txt: 1M
  ###  a. Name:
 ### b. Department:
