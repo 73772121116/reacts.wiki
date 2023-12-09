@@ -33,7 +33,11 @@
 ### c. Year:
 ### d. Register Number:
  ### e. Area of Interest:
-![Screenshot from 2023-12-08 17-43-46](https://github.com/73772121116/reacts/assets/153062366/85f86c87-0b29-41f8-9aca-c9958924c778)
+![Screenshot from 2023-12-08 17-43-46](https://github.com/73772121116/reacts/assets/153062366/85f86c87-0b29-41f8-9aca-c9958924c778)    ## 5. Add the file to the staging area. 1M
+    ## 6. Commit the file to the repo. 1M
+   ##  7. Push the file to the remote repo. 1M
+   ##  8. Add the screenshot for each step in GitHub Wiki with the topics and commands. 1M
+
 
 
 
