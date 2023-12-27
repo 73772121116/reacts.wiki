@@ -53,6 +53,7 @@
 
 ## Q2: Containerization and Orchestration | Docker 7M
 ## 1.	Download and install Docker in the Ubuntu VM 1M
+
 ![Screenshot (28)](https://github.com/73772121116/reacts/assets/153062366/1e984728-caa5-466e-9f66-97e5097108d2)
 
 
