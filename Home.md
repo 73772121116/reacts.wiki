@@ -48,6 +48,7 @@
 
 
 ## Q6: Video Creation Assignment: DevOps in 3 Minutes: 9M
+https://drive.google.com/file/d/1gFsVF3zot2n024tAlFxr4p5oLBeB7aU3/view?usp=drive_link
 
 # ASSIGNMENT 2
 
